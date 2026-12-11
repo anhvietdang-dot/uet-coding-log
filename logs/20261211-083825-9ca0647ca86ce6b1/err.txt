@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_0oiiu8_\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-nkrmj32q\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-gym0afz8\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_bpp8ujh\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-uetsyeku\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-w60dd3_n\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-kt7dw2fc\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-4_eepzlv\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-1xs_94su\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-o5kgbtw8\main.py", line 3, in <module>
+    key, value = item.split(":",1)
+                 ^^^^
+NameError: name 'item' is not defined. Did you mean: 'iter'?

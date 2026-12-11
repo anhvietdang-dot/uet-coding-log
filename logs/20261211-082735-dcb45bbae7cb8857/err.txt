@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-xi9b_z3a\main.py", line 1
+    t = tuple(map(int,input(.split())))
+                            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-3i8_dquw\main.py", line 1
+    t = tuple(map(int,input(.split())))
+                            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-9urbgemt\main.py", line 1
+    t = tuple(map(int,input(.split())))
+                            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_erasnfh\main.py", line 1
+    t = tuple(map(int,input(.split())))
+                            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-asyau6gb\main.py", line 1
+    t = tuple(map(int,input(.split())))
+                            ^
+SyntaxError: invalid syntax
