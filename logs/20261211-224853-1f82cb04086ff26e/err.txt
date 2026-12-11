@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-600ckk2n\main.py", line 3
+    ket_qua[]
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-aubcdz1o\main.py", line 3
+    ket_qua[]
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-hgt6psy4\main.py", line 3
+    ket_qua[]
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-77izhdjp\main.py", line 3
+    ket_qua[]
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-w1xuhca7\main.py", line 3
+    ket_qua[]
+            ^
+SyntaxError: invalid syntax
