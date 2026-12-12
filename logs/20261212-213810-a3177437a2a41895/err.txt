@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-i3x2njva\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-q7xr4hfj\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-h2zgqrzh\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-7j8u4_vj\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ru58qz6i\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ife6blez\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-z66llrb5\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-11evaxkq\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-q2e62vpa\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-6z6m72_g\main.py", line 7, in <module>
+    d[s] = 1
+      ^
+NameError: name 's' is not defined

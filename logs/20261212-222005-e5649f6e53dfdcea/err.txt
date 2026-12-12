@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ko46y2v4\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-0zzpgr0c\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-81w4_ik2\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-laye1xfb\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-cfza2pxb\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-nohseqf3\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-7bari2l9\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-0lkqj_1_\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-w5yks83l\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-weniwac0\main.py", line 2
+    b = list(map(int,input(.split())))
+                           ^
+SyntaxError: invalid syntax

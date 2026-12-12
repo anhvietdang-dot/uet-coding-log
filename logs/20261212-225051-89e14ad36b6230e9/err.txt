@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-7sm3u__w\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-zgh0ptwq\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-fx7j8jnk\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-iosr95h6\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-1er7ifag\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-hk5yd1q7\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-njfouwqq\main.py", line 7
+    elif i > j:
+    ^^^^
+SyntaxError: invalid syntax
