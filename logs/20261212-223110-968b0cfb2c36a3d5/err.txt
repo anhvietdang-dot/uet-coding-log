@@ -158,3 +158,83 @@ Traceback (most recent call last):
     x -5 y -10 z -2
          ^
 SyntaxError: invalid syntax
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-bw764rs2\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    math 95 science 88 english 92 history 75
+         ^^
+SyntaxError: invalid syntax
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-5vzrx27_\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    apple 10 banana 20 orange 15
+          ^^
+SyntaxError: invalid syntax
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-2_llh4xl\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    a 10 b 20 c 30
+      ^^
+SyntaxError: invalid syntax
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rww98obu\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    red 50 green 50 blue 60
+        ^^
+SyntaxError: invalid syntax
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-wd_jnx49\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    x -5 y -10 z -2
+         ^
+SyntaxError: invalid syntax
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ke1q05lc\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    math 95 science 88 english 92 history 75
+         ^^
+SyntaxError: invalid syntax
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-gy994m6i\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    apple 10 banana 20 orange 15
+          ^^
+SyntaxError: invalid syntax
+=== #28 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-w9tr98bn\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    a 10 b 20 c 30
+      ^^
+SyntaxError: invalid syntax
+=== #29 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-u7oygrme\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    red 50 green 50 blue 60
+        ^^
+SyntaxError: invalid syntax
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-758szjnv\main.py", line 1, in <module>
+    d = eval(input())
+  File "<string>", line 1
+    x -5 y -10 z -2
+         ^
+SyntaxError: invalid syntax

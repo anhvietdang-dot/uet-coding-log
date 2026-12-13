@@ -1,0 +1,48 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ez5mbwc0\main.py", line 6, in <module>
+    elif a[i]>a[i+1]>a[i+2]:
+                     ~^^^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-vhs9ht4s\main.py", line 3, in <module>
+    if a[i]<a[i+1]<a[i+2]:
+       ~^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-cszsjh7r\main.py", line 6, in <module>
+    elif a[i]>a[i+1]>a[i+2]:
+                     ~^^^^^
+IndexError: list index out of range
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-98f7piey\main.py", line 3, in <module>
+    if a[i]<a[i+1]<a[i+2]:
+       ~^^^
+IndexError: list index out of range
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-gn0ggb3p\main.py", line 6, in <module>
+    elif a[i]>a[i+1]>a[i+2]:
+                     ~^^^^^
+IndexError: list index out of range
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-fcxg_r11\main.py", line 3, in <module>
+    if a[i]<a[i+1]<a[i+2]:
+       ~^^^
+IndexError: list index out of range
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-xlmv381j\main.py", line 6, in <module>
+    elif a[i]>a[i+1]>a[i+2]:
+                     ~^^^^^
+IndexError: list index out of range
+=== #28 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-8sniehj2\main.py", line 3, in <module>
+    if a[i]<a[i+1]<a[i+2]:
+       ~^^^
+IndexError: list index out of range
