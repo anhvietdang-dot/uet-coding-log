@@ -1,0 +1,26 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-lrj59b2b\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-h3f_0emw\main.py", line 4, in <module>
+    d[a+1]=d[a]
+           ~^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ssqwzdbs\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'k1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-unxv881c\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'id'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ud7gx98h\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'code'
