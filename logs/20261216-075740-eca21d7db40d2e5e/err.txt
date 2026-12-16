@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-8t771mf0\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-hmnnrh94\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-1g1wkf_x\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-mg9x3x2q\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-l4cgry84\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-gbmqsj02\main.py", line 4, in <module>
+    for j in range(a, b**0.5):
+             ~~~~~^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
