@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-o16m96ar\main.py", line 4, in <module>
+    for i in range(a):
+             ~~~~~^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-3nyuqd5_\main.py", line 4, in <module>
+    for i in range(a):
+             ~~~~~^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-87c6dpl9\main.py", line 4, in <module>
+    for i in range(a):
+             ~~~~~^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-w9gwnhs7\main.py", line 4, in <module>
+    for i in range(a):
+             ~~~~~^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-i9gysmaw\main.py", line 4, in <module>
+    for i in range(a):
+             ~~~~~^^^
+TypeError: 'list' object cannot be interpreted as an integer
