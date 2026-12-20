@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-4t0gu41t\main.py", line 2, in <module>
+    n = tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-q0lclnop\main.py", line 2, in <module>
+    n = tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[3,'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ktz3_vxl\main.py", line 2, in <module>
+    n = tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-tf154756\main.py", line 2, in <module>
+    n = tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-z3thpqoy\main.py", line 2, in <module>
+    n = tuple(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'

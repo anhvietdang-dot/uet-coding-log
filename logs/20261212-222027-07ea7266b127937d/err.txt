@@ -34,3 +34,9 @@ Traceback (most recent call last):
     b = list(map(int,input().split()))
                      ~~~~~^^
 EOFError: EOF when reading a line
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-sro8u4qq\main.py", line 2, in <module>
+    b = list(map(int,input().split()))
+                     ~~~~~^^
+EOFError: EOF when reading a line

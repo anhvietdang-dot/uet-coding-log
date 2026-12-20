@@ -24,3 +24,29 @@ Traceback (most recent call last):
   File "C:\Users\Legion\AppData\Local\Temp\py-run-ud7gx98h\main.py", line 2, in <module>
     a = list(map(int,input().split()))
 ValueError: invalid literal for int() with base 10: 'code'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-0h1tku7e\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'a'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-6wun3pb9\main.py", line 4, in <module>
+    d[a+1]=d[a]
+           ~^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-z8en897i\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'k1'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-b7_mjlqe\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'id'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_cdvarip\main.py", line 2, in <module>
+    a = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: 'code'

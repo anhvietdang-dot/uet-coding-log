@@ -1,0 +1,5 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-59lh5osi\main.py", line 1, in <module>
+    c = int(input())
+ValueError: invalid literal for int() with base 10: '36.5'

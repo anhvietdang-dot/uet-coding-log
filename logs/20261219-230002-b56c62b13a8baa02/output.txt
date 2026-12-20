@@ -1,0 +1,54 @@
+=== #1 ===
+UPPER
+=== #2 ===
+UPPER
+=== #3 ===
+LOWER
+=== #4 ===
+LOWER
+=== #5 ===
+LOWER
+=== #6 ===
+DIGIT
+=== #7 ===
+DIGIT
+=== #8 ===
+OTHER
+=== #9 ===
+OTHER
+=== #10 ===
+UPPER
+=== #11 ===
+UPPER
+=== #12 ===
+LOWER
+=== #13 ===
+LOWER
+=== #14 ===
+LOWER
+=== #15 ===
+DIGIT
+=== #16 ===
+DIGIT
+=== #17 ===
+OTHER
+=== #18 ===
+OTHER
+=== #19 ===
+UPPER
+=== #20 ===
+UPPER
+=== #21 ===
+LOWER
+=== #22 ===
+LOWER
+=== #23 ===
+LOWER
+=== #24 ===
+DIGIT
+=== #25 ===
+DIGIT
+=== #26 ===
+OTHER
+=== #27 ===
+OTHER
