@@ -1,0 +1,108 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-twtcytos\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-f2tzorsr\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-snxi4bpp\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-c1mb2cve\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-k0kf57g8\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rrnhywm4\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-vtb9p5ez\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-sftfdnjf\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-zovzp5t0\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-lstmh97d\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-uhcsrp_m\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-45_3qo72\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-bhtim5zx\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #29 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ps0kypvb\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ev5bwezt\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #33 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-yix03m4t\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-9b56idyo\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base
+=== #36 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-8s204lz1\main.py", line 4, in <module>
+    for j in range(2, int(i**0,5)+1):
+                      ~~~^^^^^^^^
+TypeError: int() can't convert non-string with explicit base

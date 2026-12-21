@@ -1,0 +1,6 @@
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-y_h0n8wk\main.py", line 10, in <module>
+    print(k ,s, end=" ")
+          ^
+NameError: name 'k' is not defined

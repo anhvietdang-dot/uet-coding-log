@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-dmvx19uu\main.py", line 2
+    return bin(x: int, y: int).count('s')
+                ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_2d34mkp\main.py", line 2
+    return bin(x: int, y: int).count('s')
+                ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-qxvcptfa\main.py", line 2
+    return bin(x: int, y: int).count('s')
+                ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_scb7h09\main.py", line 2
+    return bin(x: int, y: int).count('s')
+                ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-em208kf1\main.py", line 2
+    return bin(x: int, y: int).count('s')
+                ^
+SyntaxError: invalid syntax

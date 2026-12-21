@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-vi0snxf0\main.py", line 10, in <module>
+    print(k ,s, end=" ")
+          ^
+NameError: name 'k' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-gg6z4m0r\main.py", line 10, in <module>
+    print(k ,s, end=" ")
+          ^
+NameError: name 'k' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-uo6xb7al\main.py", line 10, in <module>
+    print(k ,s, end=" ")
+          ^
+NameError: name 'k' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-twvvvfbk\main.py", line 10, in <module>
+    print(k ,s, end=" ")
+          ^
+NameError: name 'k' is not defined

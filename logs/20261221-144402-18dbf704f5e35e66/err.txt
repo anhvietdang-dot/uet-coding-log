@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-0mx8mlv8\main.py", line 4, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-0mx8mlv8\main.py", line 2, in hamming_distance
+    return bin(x, y).count('s')
+           ~~~^^^^^^
+TypeError: bin() takes exactly one argument (2 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-e5ztyj1e\main.py", line 4, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-e5ztyj1e\main.py", line 2, in hamming_distance
+    return bin(x, y).count('s')
+           ~~~^^^^^^
+TypeError: bin() takes exactly one argument (2 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-7wep03yc\main.py", line 4, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-7wep03yc\main.py", line 2, in hamming_distance
+    return bin(x, y).count('s')
+           ~~~^^^^^^
+TypeError: bin() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-q7_jvuvs\main.py", line 4, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-q7_jvuvs\main.py", line 2, in hamming_distance
+    return bin(x, y).count('s')
+           ~~~^^^^^^
+TypeError: bin() takes exactly one argument (2 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-i6jlj4mk\main.py", line 4, in <module>
+    print(hamming_distance(x, y))
+          ~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-i6jlj4mk\main.py", line 2, in hamming_distance
+    return bin(x, y).count('s')
+           ~~~^^^^^^
+TypeError: bin() takes exactly one argument (2 given)

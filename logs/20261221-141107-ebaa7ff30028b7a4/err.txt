@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rdtx9yq3\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rrf1sm7l\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-k5s33g2s\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rpuc7jer\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-rdyh109_\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-vm9f50hr\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-6y3n4qlm\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-tl47op3y\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-f3hl4r7u\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ynfvvxwe\main.py", line 4
+    if 
+       ^
+SyntaxError: invalid syntax

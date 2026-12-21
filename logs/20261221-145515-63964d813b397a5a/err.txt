@@ -1,0 +1,150 @@
+=== #1 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ionpk_wd\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-c6x8_u24\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ogveiv0u\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-v4ukcvoc\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-riy2pkc4\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-c3oi4ams\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-bx3xuvzy\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-xqnjx2se\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-_l5broqa\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-umcb4qk7\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-f_yt7ka3\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-e2mwtgu5\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #13 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ddvxwme8\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #14 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-zs3qiqmc\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #15 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-tms2awjp\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #16 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-vtmxvw6s\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #17 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-fn4w4oj2\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #18 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-lgaq60l_\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #19 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-zgemz8wq\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #20 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-9tnu9taa\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #21 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-z_pyf4b2\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #22 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-c0vhm4sn\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #23 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-plgkpzau\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #24 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-d82e_1oi\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #25 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-o9a8eetl\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #26 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-m3b7tvfc\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #27 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-m4514nb2\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #28 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-ztoa42kh\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #29 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-qkmgz15n\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
+=== #30 ===
+  File "C:\Users\Legion\AppData\Local\Temp\py-run-74s6516n\main.py", line 4
+    if a**2 + b**2 == m 
+                        ^
+SyntaxError: expected ':'
